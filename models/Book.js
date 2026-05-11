@@ -38,6 +38,5 @@ const bookSchema = new mongoose.Schema({
   publishedAt: Number,
 });
 
-bookSchema.index({ isbn: 1 });
 
 module.exports = mongoose.model("Book", bookSchema);

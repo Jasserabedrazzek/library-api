@@ -17,12 +17,6 @@ app.use(express.json());
 app.use("/api/auth", require("./routes/authRoutes"));
 app.use("/api/books", require("./routes/bookRoutes"));
 
-app.use("*", (req, res) => {
-  res.status(404).json({
-    status: "fail",
-    message: "Route not found",
-  });
-});
 
 app.use(errorHandler);
 
